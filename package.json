@@ -1,0 +1,20 @@
+{
+  "name": "terminal-newswire",
+  "version": "1.0.0",
+  "description": "Terminal-based newswire aggregator — Reuters, WSJ, CNBC, Yahoo Finance, AP News",
+  "main": "index.js",
+  "bin": {
+    "newswire": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "blessed": "^0.1.81",
+    "rss-parser": "^3.13.0"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "license": "MIT"
+}
